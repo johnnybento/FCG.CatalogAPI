@@ -1,0 +1,11 @@
+C:\Git\FCG\FCG Microservicos\CatalogAPI\src\FGC.CatalogAPI.Domain\bin\Release\net8.0\FGC.CatalogAPI.Domain.deps.json
+C:\Git\FCG\FCG Microservicos\CatalogAPI\src\FGC.CatalogAPI.Domain\bin\Release\net8.0\FGC.CatalogAPI.Domain.dll
+C:\Git\FCG\FCG Microservicos\CatalogAPI\src\FGC.CatalogAPI.Domain\bin\Release\net8.0\FGC.CatalogAPI.Domain.pdb
+C:\Git\FCG\FCG Microservicos\CatalogAPI\src\FGC.CatalogAPI.Domain\obj\Release\net8.0\FGC.CatalogAPI.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Git\FCG\FCG Microservicos\CatalogAPI\src\FGC.CatalogAPI.Domain\obj\Release\net8.0\FGC.CatalogAPI.Domain.AssemblyInfoInputs.cache
+C:\Git\FCG\FCG Microservicos\CatalogAPI\src\FGC.CatalogAPI.Domain\obj\Release\net8.0\FGC.CatalogAPI.Domain.AssemblyInfo.cs
+C:\Git\FCG\FCG Microservicos\CatalogAPI\src\FGC.CatalogAPI.Domain\obj\Release\net8.0\FGC.CatalogAPI.Domain.csproj.CoreCompileInputs.cache
+C:\Git\FCG\FCG Microservicos\CatalogAPI\src\FGC.CatalogAPI.Domain\obj\Release\net8.0\FGC.CatalogAPI.Domain.dll
+C:\Git\FCG\FCG Microservicos\CatalogAPI\src\FGC.CatalogAPI.Domain\obj\Release\net8.0\refint\FGC.CatalogAPI.Domain.dll
+C:\Git\FCG\FCG Microservicos\CatalogAPI\src\FGC.CatalogAPI.Domain\obj\Release\net8.0\FGC.CatalogAPI.Domain.pdb
+C:\Git\FCG\FCG Microservicos\CatalogAPI\src\FGC.CatalogAPI.Domain\obj\Release\net8.0\ref\FGC.CatalogAPI.Domain.dll

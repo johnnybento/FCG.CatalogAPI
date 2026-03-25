@@ -1,0 +1,92 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Git\\FCG\\FCG Microservicos\\CatalogAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8151198C-297B-479E-8DF8-D29287EFA890}|src\\FGC.CatalogAPI.API\\FGC.CatalogAPI.API.csproj|c:\\git\\fcg\\fcg microservicos\\catalogapi\\src\\fgc.catalogapi.api\\controllers\\gamescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8151198C-297B-479E-8DF8-D29287EFA890}|src\\FGC.CatalogAPI.API\\FGC.CatalogAPI.API.csproj|solutionrelative:src\\fgc.catalogapi.api\\controllers\\gamescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8151198C-297B-479E-8DF8-D29287EFA890}|src\\FGC.CatalogAPI.API\\FGC.CatalogAPI.API.csproj|c:\\git\\fcg\\fcg microservicos\\catalogapi\\src\\fgc.catalogapi.api\\controllers\\purchasecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8151198C-297B-479E-8DF8-D29287EFA890}|src\\FGC.CatalogAPI.API\\FGC.CatalogAPI.API.csproj|solutionrelative:src\\fgc.catalogapi.api\\controllers\\purchasecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8151198C-297B-479E-8DF8-D29287EFA890}|src\\FGC.CatalogAPI.API\\FGC.CatalogAPI.API.csproj|c:\\git\\fcg\\fcg microservicos\\catalogapi\\src\\fgc.catalogapi.api\\controllers\\userlibrarycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8151198C-297B-479E-8DF8-D29287EFA890}|src\\FGC.CatalogAPI.API\\FGC.CatalogAPI.API.csproj|solutionrelative:src\\fgc.catalogapi.api\\controllers\\userlibrarycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8151198C-297B-479E-8DF8-D29287EFA890}|src\\FGC.CatalogAPI.API\\FGC.CatalogAPI.API.csproj|c:\\git\\fcg\\fcg microservicos\\catalogapi\\src\\fgc.catalogapi.api\\fgc.catalogapi.api.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{8151198C-297B-479E-8DF8-D29287EFA890}|src\\FGC.CatalogAPI.API\\FGC.CatalogAPI.API.csproj|solutionrelative:src\\fgc.catalogapi.api\\fgc.catalogapi.api.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "GamesController.cs",
+              "DocumentMoniker": "C:\\Git\\FCG\\FCG Microservicos\\CatalogAPI\\src\\FGC.CatalogAPI.API\\Controllers\\GamesController.cs",
+              "RelativeDocumentMoniker": "src\\FGC.CatalogAPI.API\\Controllers\\GamesController.cs",
+              "ToolTip": "C:\\Git\\FCG\\FCG Microservicos\\CatalogAPI\\src\\FGC.CatalogAPI.API\\Controllers\\GamesController.cs",
+              "RelativeToolTip": "src\\FGC.CatalogAPI.API\\Controllers\\GamesController.cs",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAmwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-25T02:34:17.873Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PurchaseController.cs",
+              "DocumentMoniker": "C:\\Git\\FCG\\FCG Microservicos\\CatalogAPI\\src\\FGC.CatalogAPI.API\\Controllers\\PurchaseController.cs",
+              "RelativeDocumentMoniker": "src\\FGC.CatalogAPI.API\\Controllers\\PurchaseController.cs",
+              "ToolTip": "C:\\Git\\FCG\\FCG Microservicos\\CatalogAPI\\src\\FGC.CatalogAPI.API\\Controllers\\PurchaseController.cs",
+              "RelativeToolTip": "src\\FGC.CatalogAPI.API\\Controllers\\PurchaseController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-25T02:34:14.64Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UserLibraryController.cs",
+              "DocumentMoniker": "C:\\Git\\FCG\\FCG Microservicos\\CatalogAPI\\src\\FGC.CatalogAPI.API\\Controllers\\UserLibraryController.cs",
+              "RelativeDocumentMoniker": "src\\FGC.CatalogAPI.API\\Controllers\\UserLibraryController.cs",
+              "ToolTip": "C:\\Git\\FCG\\FCG Microservicos\\CatalogAPI\\src\\FGC.CatalogAPI.API\\Controllers\\UserLibraryController.cs",
+              "RelativeToolTip": "src\\FGC.CatalogAPI.API\\Controllers\\UserLibraryController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-25T02:34:09.638Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FGC.CatalogAPI.API.http",
+              "DocumentMoniker": "C:\\Git\\FCG\\FCG Microservicos\\CatalogAPI\\src\\FGC.CatalogAPI.API\\FGC.CatalogAPI.API.http",
+              "RelativeDocumentMoniker": "src\\FGC.CatalogAPI.API\\FGC.CatalogAPI.API.http",
+              "ToolTip": "C:\\Git\\FCG\\FCG Microservicos\\CatalogAPI\\src\\FGC.CatalogAPI.API\\FGC.CatalogAPI.API.http",
+              "RelativeToolTip": "src\\FGC.CatalogAPI.API\\FGC.CatalogAPI.API.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2026-03-25T02:33:53.803Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
